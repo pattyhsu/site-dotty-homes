@@ -593,6 +593,20 @@ a.footer-v:hover { color: var(--accent); }
 }
 .legal-footer .footer-inner { text-align: center; }
 
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  margin-bottom: 10px;
+}
+.footer-nav a {
+  color: rgba(246, 244, 237, 0.72);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.footer-nav a:hover { color: #fff; border-bottom-color: rgba(246, 244, 237, 0.45); }
+
 @media (max-width: 720px) {
   .legal-footer { font-size: 11px; padding: 16px 0; }
 }
